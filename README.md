@@ -2,7 +2,7 @@
 
 # Hi, I'm Khashayar Ghorab 👋
 
-**PhD Researcher · Applied AI Developer · Construction Safety Technology**
+**PhD Candidate · Applied AI Developer · Construction Safety Technology**
 
 Building and evaluating AI systems that turn visual observations into safer decisions.
 
